@@ -1,1 +1,1 @@
-Welcome to the Simon_Says wiki!
+Welcome to the Simon_Says wiki!!
