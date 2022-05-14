@@ -1,5 +1,5 @@
 # Parts
-* Arduino Uno
+* Arduino Uno Board
 * LED (x4)
 * Button (x4)
 * 330 Ohm Resistor (x4)
