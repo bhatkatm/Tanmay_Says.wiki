@@ -1,6 +1,6 @@
 # How it works
 
-* It starts by blinking the LEDs 5 times
+* It starts by blinking the LEDs 5 times.
 
 * After the 5 flashes are complete, One LED will light up "randomly". 
 
